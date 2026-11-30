@@ -21,6 +21,13 @@
       },
       "news": [
         {
+          "id": "v0-22-3",
+          "title": "Antena 0.22.3",
+          "text": "The dock and the live view now show whether the cursor logger is recording and warn when it is not.",
+          "publishedAt": "2026-11-30T16:38:10Z",
+          "kind": "update"
+        },
+        {
           "id": "v0-22-2",
           "title": "Antena 0.22.2",
           "text": "Optional Windows cursor logging during streams, so Montaje can frame screen zooms in long videos.",
@@ -47,21 +54,14 @@
           "text": "Changes made outside the panel now reach open forms and are no longer overwritten when you save.",
           "publishedAt": "2026-11-25T15:02:57Z",
           "kind": "update"
-        },
-        {
-          "id": "v0-21-0",
-          "title": "Antena 0.21.0",
-          "text": "Custom widgets with settings forms, a social bar and a separate ticker with its own event types.",
-          "publishedAt": "2026-11-25T12:32:25Z",
-          "kind": "update"
         }
       ],
       "platforms": {
         "windows-x86_64": {
-          "installerUrl": "https://github.com/egdev6/antena/releases/download/v0.22.2/antena_0.22.2_x64-setup.exe",
-          "latestJsonUrl": "https://github.com/egdev6/antena/releases/download/v0.22.2/latest.json",
-          "version": "0.22.2",
-          "releasedAt": "2026-11-30T14:51:44Z",
+          "installerUrl": "https://github.com/egdev6/antena/releases/download/v0.22.3/antena_0.22.3_x64-setup.exe",
+          "latestJsonUrl": "https://github.com/egdev6/antena/releases/download/v0.22.3/latest.json",
+          "version": "0.22.3",
+          "releasedAt": "2026-11-30T16:38:10Z",
           "updaterPublicKey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDQ2RkFBNEZCQjUwNTQxMDAKUldRQVFRVzErNlQ2UnJmZTl1MVpMWk9sUE82Skx0ZFRDZHFoNDRjTWlwU0NNYkJ2UzhwT1Z4YWQK",
           "detection": {
             "displayName": "antena",
