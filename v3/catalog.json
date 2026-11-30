@@ -13,17 +13,24 @@
         "YouTube"
       ],
       "iconUrl": "https://egdev6.github.io/nexo-catalog/icons/antena.png",
-      "installerUrl": "https://github.com/egdev6/antena/releases/download/v0.22.0/antena_0.22.0_x64-setup.exe",
-      "latestJsonUrl": "https://github.com/egdev6/antena/releases/download/v0.22.0/latest.json",
+      "installerUrl": "https://github.com/egdev6/antena/releases/download/v0.22.1/antena_0.22.1_x64-setup.exe",
+      "latestJsonUrl": "https://github.com/egdev6/antena/releases/download/v0.22.1/latest.json",
       "integrationLevel": "update",
-      "releasedAt": "2026-11-28T20:50:02Z",
+      "releasedAt": "2026-11-30T11:14:56Z",
       "featured": true,
-      "version": "0.22.0",
+      "version": "0.22.1",
       "links": {
         "github": "https://github.com/egdev6/antena",
         "youtube": "https://www.youtube.com/live/7iP6Vn98be8"
       },
       "news": [
+        {
+          "id": "v0-22-1",
+          "title": "Antena 0.22.1",
+          "text": "Goal bars fill again with custom CSS, and the interview widget drops its dark backdrops and gets its own CSS.",
+          "publishedAt": "2026-11-30T11:14:56Z",
+          "kind": "update"
+        },
         {
           "id": "v0-22-0",
           "title": "Antena 0.22.0",
@@ -50,13 +57,6 @@
           "title": "Antena 0.20.1",
           "text": "Independent alert background positioning, rotating on-screen messages and chat previews in Meld.",
           "publishedAt": "2026-11-25T02:02:25Z",
-          "kind": "update"
-        },
-        {
-          "id": "v0-20-0",
-          "title": "Antena 0.20.0",
-          "text": "Saved themes, plus custom overlays that follow the on-air scene and embed animated widget slots.",
-          "publishedAt": "2026-11-24T17:26:14Z",
           "kind": "update"
         }
       ],
