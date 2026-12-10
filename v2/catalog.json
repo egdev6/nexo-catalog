@@ -79,12 +79,12 @@
         "Windows"
       ],
       "iconUrl": "https://egdev6.github.io/nexo-catalog/icons/quorb.png",
-      "installerUrl": "https://github.com/egdev6/quorb/releases/download/v0.9.1/Quorb_0.9.1_x64-setup.exe",
+      "installerUrl": "https://github.com/egdev6/quorb/releases/download/v0.10.0/Quorb_0.10.0_x64-setup.exe",
       "latestJsonUrl": "https://github.com/egdev6/quorb/releases/latest/download/latest.json",
       "integrationLevel": "update",
-      "releasedAt": "2026-11-20T21:35:51Z",
+      "releasedAt": "2026-12-10T16:24:45Z",
       "featured": false,
-      "version": "0.9.1",
+      "version": "0.10.0",
       "detection": {
         "windows": {
           "displayName": "Quorb",
@@ -97,6 +97,13 @@
         "youtube": "https://youtu.be/0HFefLT4zIY"
       },
       "news": [
+        {
+          "id": "v0-10-0",
+          "title": "Quorb 0.10.0",
+          "text": "A new interface built on the EGDEV design system, with Settings at its real size and a more readable strip over light desktops.",
+          "publishedAt": "2026-12-10T16:24:45Z",
+          "kind": "update"
+        },
         {
           "id": "v0-9-1",
           "title": "Quorb 0.9.1",
