@@ -90,6 +90,13 @@
       },
       "news": [
         {
+          "id": "v0-10-0",
+          "title": "Quorb 0.10.0",
+          "text": "A new interface built on the EGDEV design system, with Settings at its real size and a more readable strip over light desktops.",
+          "publishedAt": "2026-12-10T16:24:45Z",
+          "kind": "update"
+        },
+        {
           "id": "v0-9-1",
           "title": "Quorb 0.9.1",
           "text": "First Linux release (.deb and .AppImage) and Linux credentials that persist across reboots.",
@@ -113,10 +120,10 @@
       ],
       "platforms": {
         "windows-x86_64": {
-          "installerUrl": "https://github.com/egdev6/quorb/releases/download/v0.9.1/Quorb_0.9.1_x64-setup.exe",
-          "latestJsonUrl": "https://github.com/egdev6/quorb/releases/download/v0.9.1/latest.json",
-          "version": "0.9.1",
-          "releasedAt": "2026-11-20T21:35:51Z",
+          "installerUrl": "https://github.com/egdev6/quorb/releases/download/v0.10.0/Quorb_0.10.0_x64-setup.exe",
+          "latestJsonUrl": "https://github.com/egdev6/quorb/releases/download/v0.10.0/latest.json",
+          "version": "0.10.0",
+          "releasedAt": "2026-12-10T16:24:45Z",
           "updaterPublicKey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDdGMzAxMjVBNzQ4QkI2MEYKUldRUHRvdDBXaEl3ZjA2QTRDQkNRQ1MveVlOQUtkdStQa2hENEpzcEw0YkU4aDBzWDRXUUpkTVIK",
           "detection": {
             "displayName": "Quorb",
