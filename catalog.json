@@ -13,17 +13,24 @@
         "YouTube"
       ],
       "iconUrl": "https://egdev6.github.io/nexo-catalog/icons/antena.png",
-      "installerUrl": "https://github.com/egdev6/antena/releases/download/v0.26.0/antena_0.26.0_x64-setup.exe",
+      "installerUrl": "https://github.com/egdev6/antena/releases/download/v0.27.0/antena_0.27.0_x64-setup.exe",
       "latestJsonUrl": "https://github.com/egdev6/antena/releases/latest/download/latest.json",
       "integrationLevel": "update",
-      "releasedAt": "2026-12-13T10:39:40Z",
+      "releasedAt": "2026-12-13T20:56:23Z",
       "featured": true,
-      "version": "0.26.0",
+      "version": "0.27.0",
       "links": {
         "github": "https://github.com/egdev6/antena",
         "youtube": "https://www.youtube.com/live/7iP6Vn98be8"
       },
       "news": [
+        {
+          "id": "v0-27-0",
+          "title": "Antena 0.27.0",
+          "text": "Record videos without going live: the dock's Grabar vídeo button and per-block teleprompter takes for editing in Montaje.",
+          "publishedAt": "2026-12-13T20:56:23Z",
+          "kind": "update"
+        },
         {
           "id": "v0-26-0",
           "title": "Antena 0.26.0",
@@ -50,13 +57,6 @@
           "title": "Antena 0.23.2",
           "text": "Teleprompter scripts of up to 500 blocks are now saved in full instead of being cut at 100.",
           "publishedAt": "2026-12-08T22:32:32Z",
-          "kind": "update"
-        },
-        {
-          "id": "v0-23-1",
-          "title": "Antena 0.23.1",
-          "text": "Open and close the prompter and the dock from the Nexo widget.",
-          "publishedAt": "2026-12-04T20:36:36Z",
           "kind": "update"
         }
       ]
