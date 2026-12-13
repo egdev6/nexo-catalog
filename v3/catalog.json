@@ -13,17 +13,24 @@
         "YouTube"
       ],
       "iconUrl": "https://egdev6.github.io/nexo-catalog/icons/antena.png",
-      "installerUrl": "https://github.com/egdev6/antena/releases/download/v0.25.0/antena_0.25.0_x64-setup.exe",
-      "latestJsonUrl": "https://github.com/egdev6/antena/releases/download/v0.25.0/latest.json",
+      "installerUrl": "https://github.com/egdev6/antena/releases/download/v0.26.0/antena_0.26.0_x64-setup.exe",
+      "latestJsonUrl": "https://github.com/egdev6/antena/releases/download/v0.26.0/latest.json",
       "integrationLevel": "update",
-      "releasedAt": "2026-12-11T04:45:15Z",
+      "releasedAt": "2026-12-13T10:39:40Z",
       "featured": true,
-      "version": "0.25.0",
+      "version": "0.26.0",
       "links": {
         "github": "https://github.com/egdev6/antena",
         "youtube": "https://www.youtube.com/live/7iP6Vn98be8"
       },
       "news": [
+        {
+          "id": "v0-26-0",
+          "title": "Antena 0.26.0",
+          "text": "Montaje and Criterio read the live timeline, cursor logs and interview checks through Antena's API instead of its internal folders.",
+          "publishedAt": "2026-12-13T10:39:40Z",
+          "kind": "update"
+        },
         {
           "id": "v0-25-0",
           "title": "Antena 0.25.0",
@@ -50,13 +57,6 @@
           "title": "Antena 0.23.1",
           "text": "Open and close the prompter and the dock from the Nexo widget.",
           "publishedAt": "2026-12-04T20:36:36Z",
-          "kind": "update"
-        },
-        {
-          "id": "v0-23-0",
-          "title": "Antena 0.23.0",
-          "text": "Start and stop the stream and recording from the Nexo widget, and see live previews of your custom overlays.",
-          "publishedAt": "2026-12-04T17:12:47Z",
           "kind": "update"
         }
       ],
