@@ -13,17 +13,24 @@
         "YouTube"
       ],
       "iconUrl": "https://egdev6.github.io/nexo-catalog/icons/antena.png",
-      "installerUrl": "https://github.com/egdev6/antena/releases/download/v0.27.0/antena_0.27.0_x64-setup.exe",
+      "installerUrl": "https://github.com/egdev6/antena/releases/download/v0.28.0/antena_0.28.0_x64-setup.exe",
       "latestJsonUrl": "https://github.com/egdev6/antena/releases/latest/download/latest.json",
       "integrationLevel": "update",
-      "releasedAt": "2026-12-13T20:56:23Z",
+      "releasedAt": "2026-12-15T11:59:13Z",
       "featured": true,
-      "version": "0.27.0",
+      "version": "0.28.0",
       "links": {
         "github": "https://github.com/egdev6/antena",
         "youtube": "https://www.youtube.com/live/7iP6Vn98be8"
       },
       "news": [
+        {
+          "id": "v0-28-0",
+          "title": "Antena 0.28.0",
+          "text": "Recorded-video scripts can now include screen demos and numbered chapters.",
+          "publishedAt": "2026-12-15T11:59:13Z",
+          "kind": "update"
+        },
         {
           "id": "v0-27-0",
           "title": "Antena 0.27.0",
@@ -50,13 +57,6 @@
           "title": "Antena 0.24.0",
           "text": "Reconnect to Meld and choose whether scheduled chat messages appear on screen.",
           "publishedAt": "2026-12-10T15:57:59Z",
-          "kind": "update"
-        },
-        {
-          "id": "v0-23-2",
-          "title": "Antena 0.23.2",
-          "text": "Teleprompter scripts of up to 500 blocks are now saved in full instead of being cut at 100.",
-          "publishedAt": "2026-12-08T22:32:32Z",
           "kind": "update"
         }
       ],
