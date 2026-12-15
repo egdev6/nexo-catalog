@@ -21,6 +21,13 @@
       },
       "news": [
         {
+          "id": "v0-28-0",
+          "title": "Antena 0.28.0",
+          "text": "Recorded-video scripts can now include screen demos and numbered chapters.",
+          "publishedAt": "2026-12-15T11:59:13Z",
+          "kind": "update"
+        },
+        {
           "id": "v0-27-0",
           "title": "Antena 0.27.0",
           "text": "Record videos without going live: the dock's Grabar vídeo button and per-block teleprompter takes for editing in Montaje.",
@@ -47,21 +54,14 @@
           "text": "Reconnect to Meld and choose whether scheduled chat messages appear on screen.",
           "publishedAt": "2026-12-10T15:57:59Z",
           "kind": "update"
-        },
-        {
-          "id": "v0-23-2",
-          "title": "Antena 0.23.2",
-          "text": "Teleprompter scripts of up to 500 blocks are now saved in full instead of being cut at 100.",
-          "publishedAt": "2026-12-08T22:32:32Z",
-          "kind": "update"
         }
       ],
       "platforms": {
         "windows-x86_64": {
-          "installerUrl": "https://github.com/egdev6/antena/releases/download/v0.27.0/antena_0.27.0_x64-setup.exe",
-          "latestJsonUrl": "https://github.com/egdev6/antena/releases/download/v0.27.0/latest.json",
-          "version": "0.27.0",
-          "releasedAt": "2026-12-13T20:56:23Z",
+          "installerUrl": "https://github.com/egdev6/antena/releases/download/v0.28.0/antena_0.28.0_x64-setup.exe",
+          "latestJsonUrl": "https://github.com/egdev6/antena/releases/download/v0.28.0/latest.json",
+          "version": "0.28.0",
+          "releasedAt": "2026-12-15T11:59:13Z",
           "updaterPublicKey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDQ2RkFBNEZCQjUwNTQxMDAKUldRQVFRVzErNlQ2UnJmZTl1MVpMWk9sUE82Skx0ZFRDZHFoNDRjTWlwU0NNYkJ2UzhwT1Z4YWQK",
           "detection": {
             "displayName": "antena",
@@ -70,17 +70,17 @@
           }
         },
         "darwin-aarch64": {
-          "installerUrl": "https://github.com/egdev6/antena/releases/download/v0.27.0/antena_0.27.0_universal.dmg",
-          "latestJsonUrl": "https://github.com/egdev6/antena/releases/download/v0.27.0/latest.json",
-          "version": "0.27.0",
-          "releasedAt": "2026-12-13T20:56:23Z",
+          "installerUrl": "https://github.com/egdev6/antena/releases/download/v0.28.0/antena_0.28.0_universal.dmg",
+          "latestJsonUrl": "https://github.com/egdev6/antena/releases/download/v0.28.0/latest.json",
+          "version": "0.28.0",
+          "releasedAt": "2026-12-15T11:59:13Z",
           "updaterPublicKey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDQ2RkFBNEZCQjUwNTQxMDAKUldRQVFRVzErNlQ2UnJmZTl1MVpMWk9sUE82Skx0ZFRDZHFoNDRjTWlwU0NNYkJ2UzhwT1Z4YWQK"
         },
         "darwin-x86_64": {
-          "installerUrl": "https://github.com/egdev6/antena/releases/download/v0.27.0/antena_0.27.0_universal.dmg",
-          "latestJsonUrl": "https://github.com/egdev6/antena/releases/download/v0.27.0/latest.json",
-          "version": "0.27.0",
-          "releasedAt": "2026-12-13T20:56:23Z",
+          "installerUrl": "https://github.com/egdev6/antena/releases/download/v0.28.0/antena_0.28.0_universal.dmg",
+          "latestJsonUrl": "https://github.com/egdev6/antena/releases/download/v0.28.0/latest.json",
+          "version": "0.28.0",
+          "releasedAt": "2026-12-15T11:59:13Z",
           "updaterPublicKey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDQ2RkFBNEZCQjUwNTQxMDAKUldRQVFRVzErNlQ2UnJmZTl1MVpMWk9sUE82Skx0ZFRDZHFoNDRjTWlwU0NNYkJ2UzhwT1Z4YWQK"
         }
       },
