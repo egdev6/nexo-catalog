@@ -13,17 +13,24 @@
         "YouTube"
       ],
       "iconUrl": "https://egdev6.github.io/nexo-catalog/icons/antena.png",
-      "installerUrl": "https://github.com/egdev6/antena/releases/download/v0.28.0/antena_0.28.0_x64-setup.exe",
-      "latestJsonUrl": "https://github.com/egdev6/antena/releases/download/v0.28.0/latest.json",
+      "installerUrl": "https://github.com/egdev6/antena/releases/download/v0.29.0/antena_0.29.0_x64-setup.exe",
+      "latestJsonUrl": "https://github.com/egdev6/antena/releases/download/v0.29.0/latest.json",
       "integrationLevel": "update",
-      "releasedAt": "2026-12-15T11:59:13Z",
+      "releasedAt": "2026-12-25T23:33:34Z",
       "featured": true,
-      "version": "0.28.0",
+      "version": "0.29.0",
       "links": {
         "github": "https://github.com/egdev6/antena",
         "youtube": "https://www.youtube.com/live/7iP6Vn98be8"
       },
       "news": [
+        {
+          "id": "v0-29-0",
+          "title": "Antena 0.29.0",
+          "text": "New Now playing widget that shows your current song from MusicBee or Spotify on stream.",
+          "publishedAt": "2026-12-25T23:33:34Z",
+          "kind": "update"
+        },
         {
           "id": "v0-28-0",
           "title": "Antena 0.28.0",
@@ -50,13 +57,6 @@
           "title": "Antena 0.25.0",
           "text": "Antena now runs on macOS: a universal app for Apple Silicon and Intel, signed and notarized by Apple.",
           "publishedAt": "2026-12-11T04:45:15Z",
-          "kind": "update"
-        },
-        {
-          "id": "v0-24-0",
-          "title": "Antena 0.24.0",
-          "text": "Reconnect to Meld and choose whether scheduled chat messages appear on screen.",
-          "publishedAt": "2026-12-10T15:57:59Z",
           "kind": "update"
         }
       ],
