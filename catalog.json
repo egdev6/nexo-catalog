@@ -13,17 +13,24 @@
         "YouTube"
       ],
       "iconUrl": "https://egdev6.github.io/nexo-catalog/icons/antena.png",
-      "installerUrl": "https://github.com/egdev6/antena/releases/download/v0.29.0/antena_0.29.0_x64-setup.exe",
+      "installerUrl": "https://github.com/egdev6/antena/releases/download/v0.30.0/antena_0.30.0_x64-setup.exe",
       "latestJsonUrl": "https://github.com/egdev6/antena/releases/latest/download/latest.json",
       "integrationLevel": "update",
-      "releasedAt": "2026-12-25T23:33:34Z",
+      "releasedAt": "2027-01-01T21:51:38Z",
       "featured": true,
-      "version": "0.29.0",
+      "version": "0.30.0",
       "links": {
         "github": "https://github.com/egdev6/antena",
         "youtube": "https://www.youtube.com/live/7iP6Vn98be8"
       },
       "news": [
+        {
+          "id": "v0-30-0",
+          "title": "Antena 0.30.0",
+          "text": "Teleprompter pauses that resume on their own, plus voice, gesture and gaze cues.",
+          "publishedAt": "2027-01-01T21:51:38Z",
+          "kind": "update"
+        },
         {
           "id": "v0-29-0",
           "title": "Antena 0.29.0",
@@ -50,13 +57,6 @@
           "title": "Antena 0.26.0",
           "text": "Montaje and Criterio read the live timeline, cursor logs and interview checks through Antena's API instead of its internal folders.",
           "publishedAt": "2026-12-13T10:39:40Z",
-          "kind": "update"
-        },
-        {
-          "id": "v0-25-0",
-          "title": "Antena 0.25.0",
-          "text": "Antena now runs on macOS: a universal app for Apple Silicon and Intel, signed and notarized by Apple.",
-          "publishedAt": "2026-12-11T04:45:15Z",
           "kind": "update"
         }
       ]

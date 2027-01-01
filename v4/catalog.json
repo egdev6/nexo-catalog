@@ -21,6 +21,13 @@
       },
       "news": [
         {
+          "id": "v0-30-0",
+          "title": "Antena 0.30.0",
+          "text": "Teleprompter pauses that resume on their own, plus voice, gesture and gaze cues.",
+          "publishedAt": "2027-01-01T21:51:38Z",
+          "kind": "update"
+        },
+        {
           "id": "v0-29-0",
           "title": "Antena 0.29.0",
           "text": "New Now playing widget that shows your current song from MusicBee or Spotify on stream.",
@@ -47,21 +54,14 @@
           "text": "Montaje and Criterio read the live timeline, cursor logs and interview checks through Antena's API instead of its internal folders.",
           "publishedAt": "2026-12-13T10:39:40Z",
           "kind": "update"
-        },
-        {
-          "id": "v0-25-0",
-          "title": "Antena 0.25.0",
-          "text": "Antena now runs on macOS: a universal app for Apple Silicon and Intel, signed and notarized by Apple.",
-          "publishedAt": "2026-12-11T04:45:15Z",
-          "kind": "update"
         }
       ],
       "platforms": {
         "windows-x86_64": {
-          "installerUrl": "https://github.com/egdev6/antena/releases/download/v0.29.0/antena_0.29.0_x64-setup.exe",
-          "latestJsonUrl": "https://github.com/egdev6/antena/releases/download/v0.29.0/latest.json",
-          "version": "0.29.0",
-          "releasedAt": "2026-12-25T23:33:34Z",
+          "installerUrl": "https://github.com/egdev6/antena/releases/download/v0.30.0/antena_0.30.0_x64-setup.exe",
+          "latestJsonUrl": "https://github.com/egdev6/antena/releases/download/v0.30.0/latest.json",
+          "version": "0.30.0",
+          "releasedAt": "2027-01-01T21:51:38Z",
           "updaterPublicKey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDQ2RkFBNEZCQjUwNTQxMDAKUldRQVFRVzErNlQ2UnJmZTl1MVpMWk9sUE82Skx0ZFRDZHFoNDRjTWlwU0NNYkJ2UzhwT1Z4YWQK",
           "detection": {
             "displayName": "antena",
@@ -70,17 +70,17 @@
           }
         },
         "darwin-aarch64": {
-          "installerUrl": "https://github.com/egdev6/antena/releases/download/v0.29.0/antena_0.29.0_universal.dmg",
-          "latestJsonUrl": "https://github.com/egdev6/antena/releases/download/v0.29.0/latest.json",
-          "version": "0.29.0",
-          "releasedAt": "2026-12-25T23:33:34Z",
+          "installerUrl": "https://github.com/egdev6/antena/releases/download/v0.30.0/antena_0.30.0_universal.dmg",
+          "latestJsonUrl": "https://github.com/egdev6/antena/releases/download/v0.30.0/latest.json",
+          "version": "0.30.0",
+          "releasedAt": "2027-01-01T21:51:38Z",
           "updaterPublicKey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDQ2RkFBNEZCQjUwNTQxMDAKUldRQVFRVzErNlQ2UnJmZTl1MVpMWk9sUE82Skx0ZFRDZHFoNDRjTWlwU0NNYkJ2UzhwT1Z4YWQK"
         },
         "darwin-x86_64": {
-          "installerUrl": "https://github.com/egdev6/antena/releases/download/v0.29.0/antena_0.29.0_universal.dmg",
-          "latestJsonUrl": "https://github.com/egdev6/antena/releases/download/v0.29.0/latest.json",
-          "version": "0.29.0",
-          "releasedAt": "2026-12-25T23:33:34Z",
+          "installerUrl": "https://github.com/egdev6/antena/releases/download/v0.30.0/antena_0.30.0_universal.dmg",
+          "latestJsonUrl": "https://github.com/egdev6/antena/releases/download/v0.30.0/latest.json",
+          "version": "0.30.0",
+          "releasedAt": "2027-01-01T21:51:38Z",
           "updaterPublicKey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDQ2RkFBNEZCQjUwNTQxMDAKUldRQVFRVzErNlQ2UnJmZTl1MVpMWk9sUE82Skx0ZFRDZHFoNDRjTWlwU0NNYkJ2UzhwT1Z4YWQK"
         }
       }
