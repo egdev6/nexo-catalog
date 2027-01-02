@@ -21,6 +21,13 @@
       },
       "news": [
         {
+          "id": "v0-31-0",
+          "title": "Antena 0.31.0",
+          "text": "The teleprompter now shows which point of the screen to look at, and lets you leave free slots in the script.",
+          "publishedAt": "2027-01-02T09:32:28Z",
+          "kind": "update"
+        },
+        {
           "id": "v0-30-0",
           "title": "Antena 0.30.0",
           "text": "Teleprompter pauses that resume on their own, plus voice, gesture and gaze cues.",
@@ -47,21 +54,14 @@
           "text": "Record videos without going live: the dock's Grabar vídeo button and per-block teleprompter takes for editing in Montaje.",
           "publishedAt": "2026-12-13T20:56:23Z",
           "kind": "update"
-        },
-        {
-          "id": "v0-26-0",
-          "title": "Antena 0.26.0",
-          "text": "Montaje and Criterio read the live timeline, cursor logs and interview checks through Antena's API instead of its internal folders.",
-          "publishedAt": "2026-12-13T10:39:40Z",
-          "kind": "update"
         }
       ],
       "platforms": {
         "windows-x86_64": {
-          "installerUrl": "https://github.com/egdev6/antena/releases/download/v0.30.0/antena_0.30.0_x64-setup.exe",
-          "latestJsonUrl": "https://github.com/egdev6/antena/releases/download/v0.30.0/latest.json",
-          "version": "0.30.0",
-          "releasedAt": "2027-01-01T21:51:38Z",
+          "installerUrl": "https://github.com/egdev6/antena/releases/download/v0.31.0/antena_0.31.0_x64-setup.exe",
+          "latestJsonUrl": "https://github.com/egdev6/antena/releases/download/v0.31.0/latest.json",
+          "version": "0.31.0",
+          "releasedAt": "2027-01-02T09:32:28Z",
           "updaterPublicKey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDQ2RkFBNEZCQjUwNTQxMDAKUldRQVFRVzErNlQ2UnJmZTl1MVpMWk9sUE82Skx0ZFRDZHFoNDRjTWlwU0NNYkJ2UzhwT1Z4YWQK",
           "detection": {
             "displayName": "antena",
